@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Caixinha 💸</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Minha Caixinha</h1>
+    <p>Controle suas finanças de um jeito fácil</p>
+  </header>
+
+  <main>
+    <section class="add-transaction">
+      <h2>Nova Transação</h2>
+      <input type="text" id="descricao" placeholder="Descrição">
+      <input type="number" id="valor" placeholder="Valor (R$)">
+      <select id="tipo">
+        <option value="receita">Receita</option>
+        <option value="despesa">Despesa</option>
+      </select>
+      <button id="adicionar">Adicionar</button>
+    </section>
+
+    <section class="resumo">
+      <div class="card saldo">
+        <h3>Saldo Atual</h3>
+        <p id="saldo">R$ 0,00</p>
+      </div>
+      <div class="card receitas">
+        <h3>Receitas</h3>
+        <p id="receitas">R$ 0,00</p>
+      </div>
+      <div class="card despesas">
+        <h3>Despesas</h3>
+        <p id="despesas">R$ 0,00</p>
+      </div>
+    </section>
+
+    <section class="lista">
+      <h2>Histórico</h2>
+      <ul id="lista-transacoes"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

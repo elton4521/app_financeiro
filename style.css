@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #e9f8ee;
+  color: #1a3b1d;
+}
+
+header {
+  background: #2e8b57;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  border-bottom: 5px solid #206b43;
+}
+
+main {
+  max-width: 600px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #b7d9bb;
+}
+
+.add-transaction {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-transaction input, 
+.add-transaction select {
+  padding: 10px;
+  border: 1px solid #b7d9bb;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+#adicionar {
+  background: #2e8b57;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#adicionar:hover {
+  background: #256c46;
+}
+
+.resumo {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.card {
+  background: #f0fff3;
+  border-radius: 8px;
+  padding: 15px;
+  width: 30%;
+  text-align: center;
+  box-shadow: 0 0 5px #b7d9bb;
+}
+
+.saldo p { color: #256c46; font-weight: bold; }
+.receitas p { color: #2e8b57; }
+.despesas p { color: #e74c3c; }
+
+.lista h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  background: #f7fff9;
+  border: 1px solid #b7d9bb;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.receita { border-left: 5px solid #2e8b57; }
+li.despesa { border-left: 5px solid #e74c3c; }
+
+li button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #2e8b57;
+  font-size: 16px;
+}
+
+li button:hover {
+  color: #e74c3c;
+}
